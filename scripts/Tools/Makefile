@@ -532,7 +532,7 @@ ifndef SLIBS
 endif
 
 ifdef LAPACK_LIBDIR
-   SLIBS += -L$(LAPACK_LIBDIR) -llapack -lblas
+   SLIBS += -L$(LAPACK_LIBDIR) -lflexiblas
 endif
 #SPHEREPACK for stoch
 ifdef SPHEREPACK_LIBDIR

@@ -369,7 +369,21 @@
       <queue walltimemax="1:00:00" nodemin="1" nodemax="2">develop</queue>
     </queues>
   </batch_system>
-
+<batch_system MACH="foote" type="slurm" >
+    <batch_submit>sbatch</batch_submit>
+    <submit_args>
+            <arg flag="-p" name="standard"/>
+    </submit_args>
+    <directives>
+            <directive> --tasks {{ max_tasks_per_node }}</directive>
+            <directive> --nodes {{ num_nodes }}</directive>
+            <directive> --qos=medium</directive>
+    </directives>
+    <queues>
+	    <!--      <queue walltimemax="24:00:00" nodemin="1" nodemax="64" default="true">priority</queue> -->
+      <queue walltimemax="6-24:00:00" nodemin="1" nodemax="128" default="true" >standard</queue>
+    </queues>
+  </batch_system>
 
   <batch_system MACH="eastwind" type="slurm" >
     <batch_submit>sbatch</batch_submit>

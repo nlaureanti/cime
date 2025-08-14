@@ -1092,7 +1092,62 @@ This allows using a different mpirun command to launch unit tests
     </environment_variables>
 
   </machine>
+<machine MACH="foote">
+    <DESC>PIK cluster, OS is Linux, batch system is SLURM </DESC>
+    <NODENAME_REGEX>login01.hpc2023.pik-potsdam.de</NODENAME_REGEX>
+    <OS>LINUX</OS>
+    <COMPILERS>intel,gnu</COMPILERS>
+    <MPILIBS>default</MPILIBS>
+    <CIME_OUTPUT_ROOT>/p/tmp/nicolela/cesm_exp/</CIME_OUTPUT_ROOT>
+    <DIN_LOC_ROOT>/p/tmp/nicolela/cesm_exp/input/inputdata</DIN_LOC_ROOT>
+    <DIN_LOC_ROOT_CLMFORC>/p/tmp/nicolela/cesm_exp/input/inputdata/atm/datm7</DIN_LOC_ROOT_CLMFORC>
+    <DOUT_S_ROOT>/p/tmp/nicolela/cesm_exp/$CASE</DOUT_S_ROOT>
+    <BASELINE_ROOT>/p/tmp/nicolela/cesm_exp/cesm_baselines</BASELINE_ROOT>
+    <CCSM_CPRNC>/p/tmp/nicolela/CESM/cime/CIME/non_py/cprnc</CCSM_CPRNC>
+    <GMAKE>make</GMAKE>
+    <BATCH_SYSTEM>slurm</BATCH_SYSTEM>
+    <SUPPORTED_BY>cseg</SUPPORTED_BY>
+    <MAX_TASKS_PER_NODE>128</MAX_TASKS_PER_NODE>
+    <MAX_MPITASKS_PER_NODE>128</MAX_MPITASKS_PER_NODE>
+    <PROJECT_REQUIRED>FALSE</PROJECT_REQUIRED>
+    <mpirun mpilib="default">
+      <executable>mpirun</executable>
+      <arguments>
+        <arg name="num_tasks" > -n {{ total_tasks }}</arg>
+      </arguments>
+    </mpirun>
+    <module_system type="module" allow_error="true">
+      <init_path lang="perl">/opt/ohpc/admin/lmod/lmod/init/perl</init_path>
+      <init_path lang="python">/opt/ohpc/admin/lmod/lmod/init/env_modules_python.py</init_path>
+      <init_path lang="sh">/opt/ohpc/admin/lmod/lmod/init/sh</init_path>
+      <init_path lang="csh">/opt/ohpc/admin/lmod/lmod/init/csh</init_path>
+      <cmd_path lang="perl">/opt/ohpc/admin/lmod/lmod/libexec/lmod perl</cmd_path>
+      <cmd_path lang="python">/opt/ohpc/admin/lmod/lmod/libexec/lmod python</cmd_path>
+      <cmd_path lang="sh">module</cmd_path>
+      <cmd_path lang="csh">module</cmd_path>
+      <modules>
+<command name="purge"/>
+          <command name="load">cmake/3.28.1</command>
+  </modules>
+      <modules compiler="gnu">
+        <command name="load">openmpi/4.1.6</command>
+        <command name="load">netcdf-c</command>
+        <command name="load">netcdf-fortran</command>
+       <command name="load">pnetcdf</command>
+        <command name="load">flexiblas</command>
+      </modules>
 
+      <modules compiler="intel">
+        <command name="load">intel/oneAPI/2023.2.0</command>
+        <command name="load">netcdf-c/4.9.2</command>
+        <command name="load">netcdf-fortran-intel/4.6.1</command>
+        <!-- <command name="load">pnetcdf/1.12.3</command> -->
+        <command name="load">mkl</command>
+      </modules>
+
+    </module_system>
+
+  </machine>
   <machine MACH="eastwind">
     <DESC>PNL IBM Xeon cluster, os is Linux (pgi), batch system is SLURM</DESC>
     <OS>LINUX</OS>

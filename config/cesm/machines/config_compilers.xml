@@ -764,6 +764,44 @@ using a fortran linker.
     <append> -march=core-avx2 -no-fma</append>
   </FFLAGS>
 </compiler>
+<compiler MACH="foote">
+  <MPICC> mpicc  </MPICC>
+  <MPICXX> mpicpc </MPICXX>
+  <MPIFC> mpifort </MPIFC>
+  <CFLAGS>
+    <base>  -msgx </base>
+  </CFLAGS>
+  <FFLAGS>
+    <append> -fallow-argument-mismatch -fallow-invalid-boz </append>
+  </FFLAGS>
+  <NETCDF_C_PATH>/p/system/packages/libraries/netcdf-c/4.9.2/</NETCDF_C_PATH>
+  <NETCDF_FORTRAN_PATH>/p/system/packages/libraries/netcdf-fortran/4.6.1/</NETCDF_FORTRAN_PATH>
+  <PNETCDF_PATH>/p/system/packages/libraries/pnetcdf/1.12.3/</PNETCDF_PATH>
+  <LAPACK_LIBDIR>/p/system/modulefiles/libraries/flexiblas/3.3.1/</LAPACK_LIBDIR>
+  <SLIBS>
+    <append> -lnetcdff -lnetcdf </append>
+  </SLIBS>
+</compiler>
+<compiler MACH="foote" COMPILER="intel">
+  <MPICC> mpiicc  </MPICC>
+  <MPICXX> mpiicpc </MPICXX>
+  <MPIFC> mpiifort </MPIFC>
+  <CFLAGS>
+          <append> -march=core-avx2 -msgx </append>
+  </CFLAGS>
+  <SLIBS>
+    <append>-L/p/system/packages/libraries/netcdf-fortran-intel/4.6.1/lib -lnetcdff -lnetcdf -lnetcdf -ldl -lm -L/p/system/packages/libraries/netcdf-c/4.9.2/lib -lnetcdf -Wl,-rpath -Wl,/p/tmp/nicolela/etc/pnetcdf/lib -qmkl </append>
+  </SLIBS>
+  <NETCDF_C_PATH>/p/system/packages/libraries/netcdf-c/4.9.2/</NETCDF_C_PATH>
+<NETCDF_FORTRAN_PATH>/p/system/packages/libraries/netcdf-fortran-intel/4.6.1/</NETCDF_FORTRAN_PATH>
+  <PNETCDF_PATH> /p/tmp/nicolela/etc/pnetcdf/</PNETCDF_PATH>
+  <FFLAGS>
+    <append> -march=core-avx2 -msgx </append>
+  </FFLAGS>
+  <CONFIG_ARGS>
+    <append> FCLIBS="-L$(COMPILER_PATH)/linux/compiler/lib/intel64_lin/" </append>
+  </CONFIG_ARGS>
+</compiler>
 
 <compiler MACH="perlmutter" >
   <FFLAGS>

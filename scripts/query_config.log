@@ -1,0 +1,62 @@
+08-12 10:22 CIME.XML.generic_xml DEBUG    (get_nodes) Input values: Files, entry, {'id': 'MACHINES_SPEC_FILE'}, <CIME.XML.generic_xml._Element object at 0x7f354f766f70>
+08-12 10:22 CIME.XML.generic_xml DEBUG    xpath is .//entry[@id='MACHINES_SPEC_FILE']
+08-12 10:22 CIME.XML.generic_xml DEBUG    Returning 1 nodes ([<Element 'entry' at 0x7f354f6ff3b0>])
+08-12 10:22 CIME.XML.entry_id DEBUG    (_get_value) (None, False, None)
+08-12 10:22 CIME.XML.entry_id DEBUG    Found node entry with attributes {'id': 'MACHINES_SPEC_FILE'}
+08-12 10:22 CIME.XML.generic_xml DEBUG    raw_value $CIMEROOT/config/$MODEL/machines/config_machines.xml
+08-12 10:22 CIME.XML.generic_xml DEBUG    find: CIMEROOT
+08-12 10:22 CIME.XML.generic_xml DEBUG    (get_nodes) Input values: Files, entry, {'id': 'CIMEROOT'}, <CIME.XML.generic_xml._Element object at 0x7f354f766f70>
+08-12 10:22 CIME.XML.generic_xml DEBUG    xpath is .//entry[@id='CIMEROOT']
+08-12 10:22 CIME.utils   DEBUG    CIMEROOT is /p/tmp/nicolela/cesm_emissions-driven-tutorial/cesm2.1.5-ccisens-activebvocs/cime
+08-12 10:22 CIME.XML.generic_xml DEBUG    find: MODEL
+08-12 10:22 CIME.XML.generic_xml DEBUG    (get_nodes) Input values: Files, entry, {'id': 'MODEL'}, <CIME.XML.generic_xml._Element object at 0x7f354f766f70>
+08-12 10:22 CIME.XML.generic_xml DEBUG    xpath is .//entry[@id='MODEL']
+08-12 10:22 CIME.XML.generic_xml DEBUG    Returning 1 nodes ([<Element 'entry' at 0x7f354f6f6c20>])
+08-12 10:22 CIME.XML.entry_id DEBUG    (_get_value) (None, False, None)
+08-12 10:22 CIME.XML.entry_id DEBUG    Found node entry with attributes {'id': 'MODEL'}
+08-12 10:22 CIME.XML.generic_xml DEBUG    raw_value cesm
+08-12 10:22 CIME.XML.generic_xml DEBUG    resolve: cesm
+08-12 10:22 CIME.XML.generic_xml DEBUG    raw_value cesm
+08-12 10:22 CIME.utils   DEBUG    CIMEROOT is /p/tmp/nicolela/cesm_emissions-driven-tutorial/cesm2.1.5-ccisens-activebvocs/cime
+08-12 10:22 CIME.utils   DEBUG    Setting CIME_MODEL=cesm from ~/.cime/config
+08-12 10:22 CIME.XML.generic_xml DEBUG    Initializing /p/tmp/nicolela/cesm_emissions-driven-tutorial/cesm2.1.5-ccisens-activebvocs/cime/config/cesm/config_files.xml
+08-12 10:22 CIME.XML.generic_xml DEBUG    read (cached): /p/tmp/nicolela/cesm_emissions-driven-tutorial/cesm2.1.5-ccisens-activebvocs/cime/config/cesm/config_files.xml
+08-12 10:22 CIME.XML.files DEBUG    Found schema for MACHINES_SPEC_FILE
+08-12 10:22 CIME.XML.generic_xml DEBUG    raw_value $CIMEROOT/config/xml_schemas/config_machines.xsd
+08-12 10:22 CIME.XML.generic_xml DEBUG    find: CIMEROOT
+08-12 10:22 CIME.XML.generic_xml DEBUG    (get_nodes) Input values: Files, entry, {'id': 'CIMEROOT'}, <CIME.XML.generic_xml._Element object at 0x7f354f766f70>
+08-12 10:22 CIME.XML.generic_xml DEBUG    xpath is .//entry[@id='CIMEROOT']
+08-12 10:22 CIME.utils   DEBUG    CIMEROOT is /p/tmp/nicolela/cesm_emissions-driven-tutorial/cesm2.1.5-ccisens-activebvocs/cime
+08-12 10:22 CIME.XML.machines DEBUG    Verifying using schema /p/tmp/nicolela/cesm_emissions-driven-tutorial/cesm2.1.5-ccisens-activebvocs/cime/config/xml_schemas/config_machines.xsd
+08-12 10:22 CIME.XML.generic_xml DEBUG    Initializing /p/tmp/nicolela/cesm_emissions-driven-tutorial/cesm2.1.5-ccisens-activebvocs/cime/config/cesm/machines/config_machines.xml
+08-12 10:22 CIME.XML.generic_xml DEBUG    read (cached): /p/tmp/nicolela/cesm_emissions-driven-tutorial/cesm2.1.5-ccisens-activebvocs/cime/config/cesm/machines/config_machines.xml
+08-12 10:22 CIME.XML.machines DEBUG    Infile: /home/nicolela/.cime/config_machines.xml
+08-12 10:22 CIME.XML.machines DEBUG    machine is aleph
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is .*eth\d
+08-12 10:22 CIME.XML.machines DEBUG    machine is arc4
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is .*.arc.*
+08-12 10:22 CIME.XML.machines DEBUG    machine is archer2
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is (ln\d{2}$|nid\d{6}$)
+08-12 10:22 CIME.XML.machines DEBUG    machine is athena
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is .*.cluster.net
+08-12 10:22 CIME.XML.machines DEBUG    machine is aws-hpc6a
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is regular-dy-computehpc6a-.*
+08-12 10:22 CIME.XML.machines DEBUG    machine is bluewaters
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is h2o
+08-12 10:22 CIME.XML.machines DEBUG    machine is centos7-linux
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is regex.expression.matching.your.machine
+08-12 10:22 CIME.XML.machines DEBUG    machine is cheyenne
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is .*.?cheyenne\d?.ucar.edu
+08-12 10:22 CIME.XML.machines DEBUG    machine is comet
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is comet.*.sdsc.edu
+08-12 10:22 CIME.XML.machines DEBUG    machine is constance
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is constance
+08-12 10:22 CIME.XML.machines DEBUG    machine is perlmutter
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is perlmutter
+08-12 10:22 CIME.XML.machines DEBUG    machine is daint
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is daint
+08-12 10:22 CIME.XML.machines DEBUG    machine is derecho
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is de.*.hpc.ucar.edu
+08-12 10:22 CIME.XML.machines DEBUG    machine is foote
+08-12 10:22 CIME.XML.machines DEBUG    machine regex string is login01.hpc2023.pik-potsdam.de
+08-12 10:22 CIME.XML.machines DEBUG    Found machine: foote matches login01.hpc2023.pik-potsdam.de
